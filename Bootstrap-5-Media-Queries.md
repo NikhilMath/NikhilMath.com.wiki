@@ -1,5 +1,3 @@
-# Bootstrap 5 Media Queries
-
 Simply copy and paste this at the bottom of your CSS file and boom, you have all the breakpoints that Bootstrap 5 uses.
 
 ```css
