@@ -9,4 +9,4 @@ Add this line: `.DS_store` to the file .gitignore, which can be found at the top
 
 ***
 
-#### Congratulations, if you followed these steps, `.DS_store` should not be an issue for you anymore!
+Congratulations, if you followed these steps, `.DS_store` should not be an issue for you anymore!
